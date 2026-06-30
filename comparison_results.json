@@ -1,0 +1,107 @@
+[
+  {
+    "name": "median_imputer",
+    "preprocessing": "Median imputation",
+    "accuracy": 0.7532,
+    "confusion_matrix": [
+      [
+        86,
+        14
+      ],
+      [
+        24,
+        30
+      ]
+    ]
+  },
+  {
+    "name": "median_standard_scaler",
+    "preprocessing": "Median imputation + StandardScaler",
+    "accuracy": 0.7532,
+    "confusion_matrix": [
+      [
+        86,
+        14
+      ],
+      [
+        24,
+        30
+      ]
+    ]
+  },
+  {
+    "name": "median_robust_scaler",
+    "preprocessing": "Median imputation + RobustScaler",
+    "accuracy": 0.7532,
+    "confusion_matrix": [
+      [
+        86,
+        14
+      ],
+      [
+        24,
+        30
+      ]
+    ]
+  },
+  {
+    "name": "median_minmax_scaler",
+    "preprocessing": "Median imputation + MinMaxScaler",
+    "accuracy": 0.7468,
+    "confusion_matrix": [
+      [
+        86,
+        14
+      ],
+      [
+        25,
+        29
+      ]
+    ]
+  },
+  {
+    "name": "median_quantile_transformer",
+    "preprocessing": "Median imputation + QuantileTransformer",
+    "accuracy": 0.7468,
+    "confusion_matrix": [
+      [
+        86,
+        14
+      ],
+      [
+        25,
+        29
+      ]
+    ]
+  },
+  {
+    "name": "smote_gb",
+    "preprocessing": "SMOTE + Median imputation + GradientBoosting",
+    "accuracy": 0.7727,
+    "confusion_matrix": [
+      [
+        78,
+        22
+      ],
+      [
+        13,
+        41
+      ]
+    ]
+  },
+  {
+    "name": "ros_gb",
+    "preprocessing": "RandomOverSampler + Median imputation + GradientBoosting",
+    "accuracy": 0.7532,
+    "confusion_matrix": [
+      [
+        79,
+        21
+      ],
+      [
+        17,
+        37
+      ]
+    ]
+  }
+]
